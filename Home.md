@@ -39,5 +39,5 @@ HUB1 Online Web Application (10%) essential
 HUB1 Online Android Application (0%) optional
 [AngularJS — Superheroic JavaScript MVW Framework](https://angularjs.org/)
 [Angular 2: One framework](https://angular.io/)
-[angularjs online course](href="http://javascripttrainingcourses.com/JS/Angularjs-Training)
+<a href="http://javascripttrainingcourses.com/JS/Angularjs-Training" title="Angularjs Online Training">Angularjs Online Training</a>
 <a href="http://javascript360.co.in/AngularJS-Interview-Questions" title="AngularJS Interview Questions">AngularJS Interview Questions</a>
