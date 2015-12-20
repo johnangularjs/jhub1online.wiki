@@ -21,7 +21,7 @@ JHUB1Online makes the process of communicating with your devices as simple as re
 Architecture
 The system architecture from bird's eye view:
 
-![](jhub1online/wiki/Jhub1OnlineArch.png)
+![](https://github.com/johnangularjs/jhub1online/blob/master/wiki/Jhub1OnlineArch.png)
 
 Project's elements
 Project's elements with progress to final testing stage and importance for go live stage:
